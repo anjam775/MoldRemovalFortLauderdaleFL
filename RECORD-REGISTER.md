@@ -7,8 +7,8 @@ Log of every step. New entries go at the bottom, and the file is pushed after ea
 | 1 | Niche, city, brand and domain check | Done | 2026-12-24 |
 | 2 | Build 1: website and legal pages | Done | 2026-12-24 |
 | 3 | Build 2: five more service pages | Done | 2026-12-24 |
-| 4 | Build 3: locations | **Next** | – |
-| 5 | Build 4: blog hub, posts, glossary | Coming | – |
+| 4 | Build 3: locations hub and five area pages | Done | 2026-12-24 |
+| 5 | Build 4: blog hub, posts, glossary | **Next** | – |
 | 6 | Launch | Coming | – |
 
 ## Step 1: Niche, city, brand and domain check
@@ -37,3 +37,16 @@ Log of every step. New entries go at the bottom, and the file is pushed after ea
 - **Diagrams:** five new ones, one per page.
 - **Links:** every service page has at least 3 in-text links from other pages. Home, the services hub and the Build 1 pages link to the new ones.
 - **Checks:** audit 0 issues; all pages opened at 360, 768 and 1280 px with no sideways scroll or console errors; the longer Services menu was checked on desktop.
+
+## Step 4: Build 3
+- **New pages (words, main content):** locations hub 381; Pompano Beach 988; Hollywood 1,010; Wilton Manors 949; Oakland Park 946; Lauderdale-by-the-Sea 919. The site now has 26 pages, 24 of them indexable.
+- **Demand (Semrush website, US, monthly searches / difficulty):** Pompano Beach mold removal 170/9, remediation 140/12; Wilton Manors removal 70/0; Oakland Park remediation 40/0; Lauderdale-by-the-Sea cleanup 40/5; Hollywood FL about 30 each for removal and remediation. LeadSmart listed a $160 top mold payout in these ZIP codes on 2026-12-24. A top rate is not a guarantee.
+- **No page yet:** Dania Beach, Plantation and Davie are named in plain text only.
+- **Links:** Locations menu, footer, home page paragraph, service pages. Each area page has at least 3 in-text links from other pages. `/locations` redirects to `/locations/`.
+- **Two errors from Builds 1 and 2, now corrected:**
+  1. All 9 service pages had a leftover "AC Repair" card from the template. It now reads "Mold Removal". The audit now fails if that text returns.
+  2. The House Bill 803 permit text on the home, bathroom and drywall pages left out two limits: no exemption in flood hazard areas, and written approval is needed before work starts. Both are now stated.
+- **Sources opened:** Florida Senate HB 803 summary; Fort Lauderdale and Pompano Beach HB 803 pages; Pompano Beach flood page; Wilton Manors profile, stormwater report and flood page; Wilton Manors Historical Society PDF; Oakland Park stormwater news and permit page; Local 10 (Hollywood tides); City of Hollywood climate page; Broward sea level report; Lauderdale-by-the-Sea Building Division; Momentum Realty.
+- **Limits of the sources:** the Oakland Park "nearly 90 percent" flood zone figure is from a grant application that may predate the July 2024 maps, and only part of it was read. Build years are medians of listings near $500,000, not of all homes. The Broward property appraiser link was not opened.
+- **Not sourced:** building-practice statements (salt in walls, door tracks, porch slabs, old drains) and ZIP lists by city, which overlap between cities.
+- **Checks:** audit 0 issues, area pages 87 to 90 percent unique; all pages opened at 360, 768 and 1280 px with no sideways scroll or console errors; Locations menu, hub and Hollywood page viewed. Doubled outline on linked pills fixed.

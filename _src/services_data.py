@@ -220,7 +220,7 @@ BATH = {
     "diy_pro": ["Drywall is soft, swollen or crumbling", "Mold spreads across more than about 10 square feet", "The floor gives or tiles are loose", "There is a smell with no visible source", "Water is coming from another unit"],
     "legal_h": "Permits, licenses and small jobs",
     "legal": f"""<p>Most bathroom mold falls below the 10 square foot line, so Florida's {ext(U["s8411"], "mold licensing definitions")} may not apply. Skill still matters. Ask how the room will be sealed and what happens if the mold turns out to be larger behind the wall.</p>
-<p>Replacing a small piece of drywall in a single-family home may be exempt from a city permit. Fort Lauderdale warns that {ext(U["hb803"], "projects are not automatically exempt, and the Building Official decides")}. Moving pipes or adding a fan circuit is plumbing or electrical work with its own rules.</p>""",
+<p>Replacing a small piece of drywall in a single-family home may be exempt from a city permit, but {ext(U["hb803"], "only outside flood hazard areas and only with written approval first")}. Moving pipes or adding a fan circuit is plumbing or electrical work with its own rules.</p>""",
     "local": "Beachside high-rises in Fort Lauderdale often stack bathrooms on a shared vent shaft. If several units on one line have weak fans, the fix may sit with the association and not inside your bathroom.",
     "cta3": ("Want someone to check behind the tile?", "Call to be connected with an independent local mold remediation provider."),
     "faqs": [
@@ -295,7 +295,7 @@ WATER = {
 <p><strong>Mold limits.</strong> Policies often cap mold. A Citizens comparison form shows {ext(U["citizens"], "$10,000 for fungi, wet or dry rot, or bacteria")}. Repeated leaks and poor upkeep are common exclusions.</p>
 <p><strong>Flood policies.</strong> The national flood program says its policies {ext(U["nfip"], "will not cover damage from mold")}, although there may be exceptions if you could not reach the property. Start drying as soon as it is safe, and keep proof.</p>
 <p>Do not sign away claim rights in a rush. Read any work authorization in full, and ask your insurer, agent or a lawyer if a form is unclear.</p>""",
-    "local": "Ground-floor homes near the New River, Tarpon River and the city's canals sit low, and drains can back up during heavy rain at high tide. After a storm, check garages, AC closets and the backs of ground-floor cabinets first.",
+    "local": 'Ground-floor homes near the New River, Tarpon River and the city\'s canals sit low, and drains can back up during heavy rain at high tide. After a storm, check garages, AC closets and the backs of ground-floor cabinets first. Tide and canal problems are covered for <a href="/locations/hollywood/">Hollywood</a> and <a href="/locations/pompano-beach/">Pompano Beach</a>.',
     "cta3": ("Past the 48 hour mark?", "Call to be connected with a provider who can check behind walls and under floors."),
     "faqs": [
         ("How fast does mold grow after a leak?", "It can start within a day or two on wet drywall or carpet. You may not see it for a week or more, so act on moisture and not on stains."),

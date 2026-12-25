@@ -52,9 +52,24 @@ SERVICES = [
      "Offices, shops, restaurants and rentals: planning, staff and records."),
 ]
 
-# Areas named in plain text until the area pages are built (Build 3).
 ZIPS = "33301, 33304, 33305, 33306, 33308, 33309, 33311, 33312, 33315, 33316 and 33334"
-NEARBY = ["Wilton Manors", "Oakland Park", "Lauderdale-by-the-Sea", "Pompano Beach", "Hollywood", "Dania Beach", "Plantation", "Davie"]
+# slug, name, ZIP codes. Order: search demand first.
+LOCATIONS = [
+    ("pompano-beach", "Pompano Beach", "33060, 33062, 33064, 33069"),
+    ("hollywood", "Hollywood", "33019, 33020, 33021, 33024"),
+    ("wilton-manors", "Wilton Manors", "33305, 33311, 33334"),
+    ("oakland-park", "Oakland Park", "33309, 33311, 33334"),
+    ("lauderdale-by-the-sea", "Lauderdale-by-the-Sea", "33308"),
+]
+OTHER_AREAS = ["Dania Beach", "Plantation", "Davie"]  # no page yet
+NEARBY = [n for _, n, _ in LOCATIONS] + OTHER_AREAS
+
+
+def area_items():
+    """List items for every area: links where a page exists, plain text elsewhere."""
+    return (f'<li><a href="/">{CITY}</a></li>'
+            + "".join(f'<li><a href="/locations/{s}/">{n}</a></li>' for s, n, _ in LOCATIONS)
+            + "".join(f"<li>{n}</li>" for n in OTHER_AREAS))
 
 
 DISCLOSURE = (
@@ -148,6 +163,7 @@ def breadcrumb_schema(trail, url):
 
 def header_html():
     svc = "".join(f'<li><a href="/services/{s}/">{esc(n)}</a></li>' for s, n, _ in SERVICES)
+    loc = "".join(f'<li><a href="/locations/{s}/">{esc(n)}</a></li>' for s, n, _ in LOCATIONS)
     return f"""<a class="skip" href="#main">Skip to content</a>
 <header class="site"><div class="wrap hbar">
 <a class="logo" href="/" aria-label="{BRAND} home">{LOGO_SVG}<span>{BRAND}</span></a>
@@ -155,6 +171,7 @@ def header_html():
 <nav class="main" id="mainnav" aria-label="Main"><ul>
 <li><a href="/">Mold Removal</a></li>
 <li class="dd"><a href="/services/">Services</a><ul class="sub">{svc}</ul></li>
+<li class="dd"><a href="/locations/">Locations</a><ul class="sub">{loc}</ul></li>
 <li><a href="/about/">About</a></li>
 <li><a href="/contact/">Contact</a></li>
 </ul></nav>
@@ -171,7 +188,7 @@ def social_html():
 
 def footer_html():
     svc = "".join(f'<li><a href="/services/{s}/">{esc(n)}</a></li>' for s, n, _ in SERVICES)
-    areas = "".join(f"<li>{esc(n)}</li>" for n in [CITY] + NEARBY)
+    areas = area_items() + '<li><a href="/locations/">All areas</a></li>'
     return f"""<section class="callband"><div class="wrap">
 <h2>Found mold in your Fort Lauderdale home?</h2>
 <p>Call to be connected with an independent local mold remediation provider serving Fort Lauderdale and Broward County.</p>

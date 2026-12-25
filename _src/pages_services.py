@@ -57,9 +57,9 @@ def render(p):
 <section class="sources"><h2>Sources</h2><ul>{li(f'<a href="{u}" rel="noopener">{esc(t)}</a>' for t, u in p['sources'])}</ul>
 <p class="reviewed">Last reviewed {LAST_REVIEWED}. General information only. See the <a href="/editorial-policy/">editorial policy</a>.</p></section>
 <h2>Related mold services</h2>
-<div class="cards"><a class="card" href="/"><h3>AC Repair</h3><p>Symptoms, common repairs and what they involve.</p><span class="more">AC repair in Fort Lauderdale</span></a>{related}</div>
+<div class="cards"><a class="card" href="/"><h3>Mold Removal</h3><p>How removal works, Florida rules and what it involves.</p><span class="more">Mold removal in Fort Lauderdale</span></a>{related}</div>
 <h2>{esc(name)} near you</h2>
-<ul class="pills">{"".join(f"<li>{esc(n)}</li>" for n in [CITY] + NEARBY)}</ul>
+<ul class="pills">{area_items()}</ul>
 </div>"""
     service_node = {
         "@type": "Service", "@id": DOMAIN + url + "#service", "name": p["h1"], "serviceType": p["service_type"],

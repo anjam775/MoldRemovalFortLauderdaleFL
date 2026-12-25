@@ -58,6 +58,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,s
 .localnote{background:#fcf5e9;border-left:5px solid #9a4a08;padding:14px 18px;border-radius:8px;margin:26px 0}
 .pills{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px}.pills li,.pills a{display:inline-block;border:1px solid #d3e1d7;border-radius:999px;padding:6px 12px;text-decoration:none;font-weight:600;font-size:.93rem}
 .pills a:hover{border-color:#1d5b3f}
+.pills li:has(a){border:0;padding:0;background:none}
 @media (max-width:700px){.two{grid-template-columns:1fr}}
 .post{max-width:820px}.posthead{padding-top:24px}.cat{font-weight:800;color:#743505;text-transform:uppercase;font-size:.85rem;letter-spacing:.04em;margin:0 0 6px}
 .byline{color:#4a5563;font-size:.93rem}.feat{width:100%;height:auto;border-radius:12px;display:block;margin:10px 0 6px}
@@ -104,6 +105,7 @@ https://:project.pages.dev/*
 REDIRECTS = """/index.html / 301
 /home / 301
 /services /services/ 301
+/locations /locations/ 301
 /mold-removal / 301
 /mold-remediation / 301
 /services/mold-removal / 301

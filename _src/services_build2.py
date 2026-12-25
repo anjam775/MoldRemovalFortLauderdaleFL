@@ -71,7 +71,7 @@ CONDO = {
     "legal": f"""<p>Ask the board whether contractors must be approved. Then check the mold remediator's license through the {ext(U["dbprfaq"], "state's license lookup")}. Law sets a floor of {ext(U["s8421"], "$1 million in liability cover")}, though many buildings ask for more and want to be named on the certificate.</p>
 <p>The city's newer permit break for small jobs is written for {ext(U["hb803"], "single-family residential property")}. Do not assume it covers a condo. Ask the building department before drywall goes back up.</p>
 <p>Claims have a clock. Florida allows {ext(U["claims"], "one year from the date of loss for a new claim")}, but a slow report can still hurt you.</p>""",
-    "local": "Along Galt Ocean Drive and the beach, many towers were built decades ago, and older pipe risers can fail floor by floor. If your neighbors have had wall repairs, ask the manager for the riser history.",
+    "local": 'Along Galt Ocean Drive and the beach, many towers were built decades ago, and older pipe risers can fail floor by floor. If your neighbors have had wall repairs, ask the manager for the riser history. Beach condos to the north have their own page: <a href="/locations/lauderdale-by-the-sea/">Lauderdale-by-the-Sea</a>.',
     "cta3": ("Need someone who can work in your building?", "Call to be connected with an independent mold remediation provider serving Fort Lauderdale condos."),
     "faqs": [
         ("Is the condo association responsible for mold in my unit?", "Sometimes. It maintains the common elements, so a failed shared pipe is often its problem. Mold from your own fixtures or humidity is usually yours. The declaration and the cause decide."),
@@ -209,9 +209,9 @@ DRYWALL = {
     "diy_pro": ["The damp area is larger than about 10 square feet", "A ceiling bulges, drips or cracks", "The home was built before 1980", "You can see insulation or wires", "The leak has not been found"],
     "legal_h": "Permits and contractor licenses for wall repair",
     "legal": f"""<p>Removing more than {ext(U["s8411"], "10 square feet of moldy material")} calls for a Florida mold remediator. One standard drywall sheet is 32 square feet, so many wall jobs pass that line.</p>
-<p>Replacing the board is a building question. In a single-family home, minor drywall repair {ext(U["hb803"], "may be exempt when the work is valued under $7,500")}, based on a licensed contractor's estimate. The city still has the final say. Condos, shops and rental buildings should ask before they start.</p>
+<p>Replacing the board is a building question. In a single-family home, minor drywall repair valued under $7,500 may be exempt, {ext(U["hb803"], "unless any part of the property is in a flood hazard area")}. You also need the city's written approval before work begins. Condos, shops and rental buildings do not qualify.</p>
 <p>The person who removes the mold should not also be the one who {ext(U["s8419"], "assesses the same building within 12 months")}. If you want an outside check before the wall is closed, hire the assessor yourself.</p>""",
-    "local": "Outside walls in many Fort Lauderdale homes are concrete block with drywall over thin wood strips. There is almost no gap to dry through, so the board often has to come off even when the leak was small.",
+    "local": 'Outside walls in many Fort Lauderdale homes are concrete block with drywall over thin wood strips. There is almost no gap to dry through, so the board often has to come off even when the leak was small. Houses in <a href="/locations/wilton-manors/">Wilton Manors</a> and <a href="/locations/oakland-park/">Oakland Park</a> are built much the same way.',
     "cta3": ("Ready to find out what is behind it?", "Call to be connected with an independent mold remediation provider in Fort Lauderdale."),
     "faqs": [
         ("Can mold on drywall be cleaned, or must it be replaced?", "Clean it only if the board is hard, painted and dry, and the spots are on the surface. Replace it when it is soft, stained through or moldy on unpainted paper."),

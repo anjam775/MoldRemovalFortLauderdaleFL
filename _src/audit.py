@@ -13,7 +13,7 @@ BANNED = ["24/7", "24 hours a day", "24-hour", "around the clock", "day or night
           "arrival window", "certified", "iicrc-certified", "licensed technicians", "insured and bonded",
           "5-star", "award-winning", "minutes away", "60 minutes", "free estimate", "years in business",
           "10+ years", "based in", "home base", "placeholder", "lorem", "coming soon", "example.com",
-          "wesley", "pasco", "cooling pros", "scottsdale", "arizona", "maricopa", "guarantee results", "toxic mold"]
+          "wesley", "pasco", "cooling pros", "scottsdale", "arizona", "maricopa", "guarantee results", "toxic mold", "<h3>ac repair</h3>", "ac repair in", "common repairs and what they involve"]
 WE_PAT = re.compile(r"(?<![.\w])(we|our|us)\b", re.I)
 
 
@@ -182,7 +182,7 @@ def main():
             m = re.search(r"<main.*?</main>", open(f, encoding="utf-8").read(), re.S).group(0)
             w = re.findall(r"[a-z0-9']+", re.sub(r"<[^>]+>", " ", m).lower())
             sh[rel] = {tuple(w[i:i + 5]) for i in range(len(w) - 4)}
-            if not re.search(r"\b3[34]\d{3}\b", m) or "Pasco County" not in m:
+            if not re.search(r"\b3[34]\d{3}\b", m) or "Broward County" not in m:
                 issues.append(f"{rel}: ZIP or county missing")
     print("\nLocation page uniqueness:")
     for r, s in sorted(sh.items()):

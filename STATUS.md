@@ -5,10 +5,10 @@
 
 | | Step | State |
 |---|---|---|
-| Previous | Step 2: Build 1, website and legal pages | Done, pushed |
-| Current | Step 3: Build 2, five more service pages (9 in total) | Done, audit 0 issues |
-| Next | Step 4: Build 3, locations hub and area pages | Ready to start |
-| Coming | Build 4 blog and glossary, then launch | Planned |
+| Previous | Step 3: Build 2, five more service pages (9 in total) | Done, pushed |
+| Current | Step 4: Build 3, locations hub and five area pages | Done, audit 0 issues |
+| Next | Step 5: Build 4, blog hub, first posts and glossary | Ready to start |
+| Coming | Launch: domain, phone, form email, Cloudflare Pages | Planned |
 
 ## Working rules
 - Update STATUS.md and RECORD-REGISTER.md after every step or build, then push all files to `main`.

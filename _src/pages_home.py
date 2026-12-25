@@ -57,7 +57,9 @@ def body():
     svc_cards = "".join(
         f'<a class="card" href="/services/{s}/"><h3>{esc(n)}</h3><p>{esc(d)}</p><span class="more">{esc(n)} in Fort Lauderdale</span></a>'
         for s, n, d in SERVICES)
-    areas = "".join(f"<li>{esc(n)}</li>" for n in [f"Fort Lauderdale ({ZIPS})"] + NEARBY)
+    areas = (f"<li>Fort Lauderdale ({ZIPS})</li>"
+             + "".join(f'<li><a href="/locations/{s}/">Mold removal in {esc(n)}</a></li>' for s, n, _ in LOCATIONS)
+             + "".join(f"<li>{esc(n)}</li>" for n in OTHER_AREAS))
     sources = "".join(f'<li><a href="{u}" rel="noopener">{esc(t)}</a></li>' for t, u in SOURCES)
     return f"""
 <section class="hero"><div class="wrap grid">
@@ -161,7 +163,8 @@ def body():
 <p>Get at least two written scopes that list the rooms, square footage, containment, disposal and drying plan. A price with no scope tells you little.</p>
 
 <h2>Do you need a permit for the repairs?</h2>
-<p>Since July 1, 2026, some small cosmetic jobs on single-family homes may skip a building permit when the work is {ext(U["hb803"], "under $7,500, based on a licensed contractor's estimate")}. Minor drywall repair can qualify, but it is not automatic. The city's building official decides, so ask before walls are rebuilt. Plumbing, electrical and AC work follow their own rules.</p>
+<p>Often, yes. Since July 1, 2026, some small cosmetic jobs on single-family homes may skip a building permit when the work is valued under $7,500. Minor drywall repair can qualify, but {ext(U["hb803"], "not on property that is partly or fully in a flood hazard area")}. That rules out many homes near the canals and the beach. Condos and commercial buildings are left out too.</p>
+<p>The break is not automatic. You need the city's written approval before work starts. Plumbing, electrical and AC work follow their own rules.</p>
 
 <h2>Mold and your health</h2>
 <p>Mold affects people differently. The CDC lists {ext(U["cdc"], "a stuffy nose, sore throat, coughing, burning eyes and skin rash")}, and says some people feel nothing at all. People with asthma, allergies, lung disease or weak immune systems face more risk. Talk to a doctor about symptoms. A mold company cannot diagnose you.</p>
@@ -169,6 +172,7 @@ def body():
 <p>The EPA says a moldy area {ext(U["epahome"], "under about 10 square feet can often be handled by the homeowner")}. Wear gloves, goggles and an N95 mask. Scrub hard surfaces with detergent and water, then dry them fully. Never mix bleach with ammonia, and do not paint over mold, because the paint is likely to peel.</p>
 
 <h2>Areas served around Fort Lauderdale</h2>
+<p>Mold has different causes a few miles apart. <a href="/locations/pompano-beach/">Pompano Beach</a> takes canal water from upstream storms, while <a href="/locations/hollywood/">Hollywood</a> deals with king tides. <a href="/locations/wilton-manors/">Wilton Manors</a> has leaks at old additions, and much of <a href="/locations/oakland-park/">Oakland Park</a> is mapped as flood-prone. In <a href="/locations/lauderdale-by-the-sea/">Lauderdale-by-the-Sea</a>, the usual culprit is a closed-up condo. See <a href="/locations/">all areas served</a>.</p>
 <ul class="areas">{areas}</ul>
 
 {faq_html(FAQS, "Mold removal questions")}

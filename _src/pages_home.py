@@ -82,9 +82,9 @@ def body():
 <tr><td><a href="/services/black-mold-removal/">Dark green or black patches</a></td><td>Material that stayed wet for days or longer</td><td>Leave it alone and measure the area</td></tr>
 <tr><td><a href="/services/ac-mold-removal/">Black specks around an AC vent</a></td><td>Condensation, a dirty coil or damp duct liner</td><td>Turn the system off</td></tr>
 <tr><td><a href="/services/bathroom-mold-removal/">Spots on a shower ceiling</a></td><td>Steam with weak airflow</td><td>Run the fan and clean hard surfaces</td></tr>
-<tr><td>Soft wall or bubbling paint</td><td>Pipe, window or roof leak behind it</td><td>Shut off the water if a pipe is leaking</td></tr>
+<tr><td><a href="/services/drywall-ceiling-mold-removal/">Soft wall or bubbling paint</a></td><td>Pipe, window or roof leak behind it</td><td>Shut off the water if a pipe is leaking</td></tr>
 <tr><td><a href="/services/mold-after-water-damage/">Stains after a storm or leak</a></td><td>Wet insulation, drywall or flooring</td><td>Take photos and start drying</td></tr>
-<tr><td>Fuzzy growth on shoes or furniture</td><td>High humidity in a closed home</td><td>Lower the humidity below 60%</td></tr>
+<tr><td><a href="/services/closet-furniture-mold-removal/">Fuzzy growth on shoes or furniture</a></td><td>High humidity in a closed home</td><td>Lower the humidity below 60%</td></tr>
 </tbody></table></div>
 {cta_box("Found mold and not sure how far it goes?", "Call to reach a local provider and describe what you see, where it is and what got wet.")}
 
@@ -127,9 +127,9 @@ def body():
 <ul>
 <li><strong>Humidity that rarely lets up.</strong> When the AC is off or too large for the space, indoor air stays damp. The state advises keeping {ext(U["doh"], "indoor humidity below 60%")}.</li>
 <li><strong>Sudden floods.</strong> On April 12, 2023, {ext(U["flood23"], "25.91 inches of rain were reported at the airport")}, a state record. Homes that were not fully dried can still hide growth behind baseboards.</li>
-<li><strong>Homes left closed.</strong> Seasonal owners who raise the thermostat or shut the AC off may return to mold on walls, clothes and furniture.</li>
+<li><strong>Homes left closed.</strong> Seasonal owners who raise the thermostat or shut the AC off may return to mold on walls, <a href="/services/closet-furniture-mold-removal/">clothes and furniture</a>.</li>
 <li><strong>Stacked living.</strong> In condos, water from one unit often shows up in another. The source may be a floor or two above the stain.</li>
-<li><strong>Flat and tile roofs.</strong> Small roof leaks can soak a ceiling for weeks before a stain appears.</li>
+<li><strong>Flat and tile roofs.</strong> Small roof leaks can soak a ceiling for weeks before a stain appears. Homes with an attic should check for <a href="/services/attic-mold-removal/">attic mold</a> after big storms.</li>
 </ul>
 {cta_box("Mold came back after you cleaned it?", "That usually means water is still getting in. Call to be connected with a local remediation provider.")}
 
@@ -140,9 +140,11 @@ def body():
 
 <h2>Condos, rentals and who pays</h2>
 <h3>Condo owners</h3>
-<p>Florida law splits the building between the association and you. The association insures {ext(U["condo"], "the property as originally installed, while owners cover floor, wall and ceiling coverings, cabinets, appliances and personal items")}. Unfinished drywall often falls on the association side, and paint or tile on yours. Report a leak to the manager in writing the same day, since the source may be in a shared pipe.</p>
+<p>Florida law splits the building between the association and you. The association insures {ext(U["condo"], "the property as originally installed, while owners cover floor, wall and ceiling coverings, cabinets, appliances and personal items")}. Unfinished drywall often falls on the association side, and paint or tile on yours. Report a leak to the manager in writing the same day, since the source may be in a shared pipe. The <a href="/services/condo-mold-removal/">condo mold removal</a> page covers access, repairs and board rules.</p>
 <h3>Renters and landlords</h3>
 <p>Florida's rental law does not mention mold by name. It does require landlords to {ext(U["landlord"], "follow housing codes or keep roofs, windows and plumbing in good repair")}. Send dated photos and a written notice. A tenant who causes the damp is treated differently.</p>
+<h3>Businesses</h3>
+<p>Shops, offices and rental buildings need staff notices, phased work and good records. Start with <a href="/services/commercial-mold-remediation/">commercial mold remediation</a>.</p>
 <h3>Insurance</h3>
 <p>Mold cover is often capped. The comparison form from Citizens, the state-backed insurer, lists {ext(U["citizens"], "a $10,000 limit for fungi, rot and bacteria")} on its standard homeowners policy. Your limit may differ. Tell your insurer soon: Florida gives you {ext(U["claims"], "one year from the date of loss for a new claim and 18 months for a supplemental one")}.</p>
 

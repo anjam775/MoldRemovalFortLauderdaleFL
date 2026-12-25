@@ -40,6 +40,16 @@ SERVICES = [
      "Shower ceilings, vanities and grout: surface mildew or a hidden leak?"),
     ("mold-after-water-damage", "Mold Removal After Water Damage",
      "Leaks, storms and floods: the drying window, removal and claim deadlines."),
+    ("condo-mold-removal", "Condo Mold Removal",
+     "Leaks between units, who repairs what and how to work with the board."),
+    ("attic-mold-removal", "Attic Mold Removal",
+     "Roof leaks, sweating ducts and fans that vent into the attic."),
+    ("drywall-ceiling-mold-removal", "Drywall & Ceiling Mold Removal",
+     "When to cut, how far to cut and what must be dry before patching."),
+    ("closet-furniture-mold-removal", "Closet & Furniture Mold Removal",
+     "Shoes, clothes, sofas and closed-up homes: what to save and how."),
+    ("commercial-mold-remediation", "Commercial Mold Remediation",
+     "Offices, shops, restaurants and rentals: planning, staff and records."),
 ]
 
 # Areas named in plain text until the area pages are built (Build 3).
@@ -362,5 +372,15 @@ U = {
     "hb803": "https://www.fortlauderdale.gov/Government/Departments/Development-Services/HB-803",
     "flood23": "https://www.broward.org/flood/Pages/default.aspx",
     "city": "https://www.fortlauderdale.gov/Residents",
+    "condomaint": "https://www.flsenate.gov/Laws/Statutes/2024/718.113",
+    "condoaccess": "https://m.flsenate.gov/statutes/718.111",
+    "osha": "https://www.osha.gov/publications/shib101003",
+    "epaguide": "https://www.epa.gov/mold/mold-remediation-schools-and-commercial-buildings-guide-chapter-2",
+    "epacourse": "https://www.epa.gov/node/58595",
+    "fsec": "https://energyresearch.ucf.edu/consumer/buildings/building-science-basics/mold-growth/",
+    "bsc": "https://www.buildingscience.com/documents/building-science-insights-newsletters/bsi-109-how-changing-filters-led-condensation-and",
+    "ifasclose": "https://ask.ifas.ufl.edu/publication/HE887",
+    "ifasmildew": "https://ask.ifas.ufl.edu/en/publication/FY796",
+    "ifasrooms": "https://journals.flvc.org/edis/article/download/116529/114713/168277",
     "census": "https://www.broward.org/Planning/Demographics/Documents/Census/City2020Census.pdf",
 }

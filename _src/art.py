@@ -83,3 +83,36 @@ WET = fig("wt-t", 190, "Timeline after a leak: first 24 hours stop water and sta
     + t(350, 134, "Finish drying walls,", 14, False, "#18212b", "middle") + t(350, 154, "floors and padding", 14, False, "#18212b", "middle")
     + t(560, 134, "Look and smell for", 14, False, "#18212b", "middle") + t(560, 154, "growth behind surfaces", 14, False, "#18212b", "middle"),
     "The drying window follows EPA advice to dry wet materials within 24 to 48 hours.")
+
+CONDO = fig("cd-t", 230, "Condo leak path: water from an upper unit runs through a shared wall and shows up as mold on the ceiling below",
+    f'<path d="M60 30 H420 V206 H60 z M60 88 H420 M60 146 H420 M240 30 V206" fill="#fff" stroke="{INK}" stroke-width="4"/>'
+    f'<path d="M262 44 V146 M262 146 q0 6 -14 6 H190" fill="none" stroke="{WATER}" stroke-width="7" stroke-linecap="round" stroke-dasharray="12 7"/>' + spots(178, 160, .8)
+    + t(300, 64, "Unit above", 14, True) + t(300, 122, "Next floor", 14, True) + t(76, 192, "Where you see it", 14, True)
+    + t(446, 62, "1. Tell the manager", 15, True) + t(446, 92, "2. Tell the unit above", 15, True) + t(446, 122, "3. Tell your insurer", 15, True) + t(446, 152, "4. Stop water, then", 15, True) + t(464, 172, "remove the mold", 15, True),
+    "Water follows pipes and gaps, so the stain may be a floor or a wall away from the leak.")
+
+ATTIC = fig("at-t", 230, "Three common sources of attic mold in South Florida: a roof leak, a sweating AC duct and a bathroom fan that ends in the attic",
+    f'<path d="M70 176 L360 26 L650 176 z" fill="#fff" stroke="{INK}" stroke-width="5" stroke-linejoin="round"/>'
+    f'<path d="M250 62 v18 M262 58 v18" stroke="{WATER}" stroke-width="4" stroke-linecap="round"/>' + spots(262, 104, .6)
+    + f'<rect x="320" y="126" width="130" height="26" rx="13" fill="#fcf5e9" stroke="{AMBER}" stroke-width="3"/><path d="M340 160 v6 M370 160 v6 M400 160 v6 M430 160 v6" stroke="{WATER}" stroke-width="4" stroke-linecap="round"/>'
+    + f'<path d="M530 176 v-34 M518 154 l12 -13 l12 13" fill="none" stroke="{GREEN}" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>'
+    + t(180, 140, "Roof leak", 14, True) + t(385, 116, "Sweating duct", 14, True, INK, "middle") + t(530, 200, "Fan ends in attic", 14, True, INK, "middle") + t(200, 200, "Look here first after rain", 13),
+    "Each source needs its own repair. Cleaning the wood without fixing the source will not last.")
+
+DRYWALL = fig("dw-t", 220, "Cross section of a wall: a small stain on the painted side can sit in front of a much larger patch on the back paper",
+    f'<rect x="150" y="30" width="26" height="150" fill="#f3efe6" stroke="{INK}" stroke-width="3"/><rect x="176" y="30" width="110" height="150" fill="#fff" stroke="{LINE}" stroke-width="3"/><rect x="286" y="30" width="44" height="150" fill="#d9d9d4" stroke="{INK}" stroke-width="3"/>'
+    f'<path d="M180 70 V170" stroke="{MOLD}" stroke-width="9" stroke-linecap="round" stroke-dasharray="2 12"/>' + spots(144, 142, .4)
+    + f'<path d="M214 34 V120 M214 128 v8" stroke="{WATER}" stroke-width="5" stroke-linecap="round"/>'
+    + t(134, 118, "Small stain", 14, True, INK, "end") + t(134, 136, "on the paint", 13, False, "#18212b", "end")
+    + t(360, 66, "Leak inside the wall", 14, True) + t(360, 100, "Growth on the back paper", 14, True) + t(360, 134, "Block or framing behind", 14, True) + t(360, 164, "What you see is often the edge", 13),
+    "Drywall is gypsum between two sheets of paper. Mold feeds on the paper, often on the side you cannot see.")
+
+CLOSET = fig("cl-t", 200, "How a closet grows mold: still air, a cool outside wall and packed items hold moisture, while open doors and gaps let it dry",
+    box(24, 34, 320, 62, "Holds moisture", "Closed door, packed shelves, items on the floor", "#fcf5e9", AMBER) + box(24, 116, 320, 62, "Lets it dry", "Open or slatted door, wire shelves, gaps")
+    + arrow(344, 65, 420, 65) + arrow(344, 147, 420, 147) + box(424, 34, 272, 62, "Fuzz on leather and cloth", "Then on the wall behind", "#fcf5e9", AMBER) + box(424, 116, 272, 62, "Air moves, damp leaves", "Aim for humidity below 60%"),
+    "Most closet mold is a moving-air and humidity problem, unless one spot on the wall is wet.")
+
+COMM = fig("cm-t", 190, "OSHA groups workplace mold jobs by size: up to 10 square feet, 10 to 30, 30 to 100, and more than 100",
+    box(16, 50, 164, 80, "Level I", "10 sq ft or less") + box(192, 50, 164, 80, "Level II", "10 to 30 sq ft") + box(368, 50, 164, 80, "Level III", "30 to 100 sq ft", "#fcf5e9", AMBER) + box(544, 50, 160, 80, "Level IV", "Over 100 sq ft", "#fcf5e9", AMBER)
+    + t(186, 160, "Trained maintenance staff may be enough", 14, False, "#18212b", "middle") + t(536, 160, "Expert oversight advised", 14, False, "#18212b", "middle"),
+    "Size bands from OSHA's mold guide. In Florida, the mold license law starts above 10 square feet.")

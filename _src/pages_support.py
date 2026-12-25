@@ -16,8 +16,8 @@ def simple(url, title, desc, h1, inner, trail, page_type="WebPage", extra_nodes=
 def services_hub():
     url = "/services/"
     title = "Mold Removal Services in Fort Lauderdale, FL"
-    desc = ("Mold removal services in Fort Lauderdale, FL: black mold, AC and duct mold, bathroom mold and mold after "
-            "water damage. Find the right page.")
+    desc = ("Mold removal services in Fort Lauderdale, FL: walls, AC, bathrooms, attics, closets, condos and "
+            "businesses. Find the right page.")
     cards = '<a class="card" href="/"><h3>Mold Removal</h3><p>How remediation works, Florida rules, cost factors and insurance.</p><span class="more">Mold removal in Fort Lauderdale</span></a>' + "".join(
         f'<a class="card" href="/services/{s}/"><h3>{esc(n)}</h3><p>{esc(d)}</p><span class="more">{esc(n)} in Fort Lauderdale</span></a>'
         for s, n, d in SERVICES)
@@ -30,6 +30,11 @@ def services_hub():
 <li><strong>Specks around a vent, or a smell when the AC starts:</strong> switch it off and see <a href="/services/ac-mold-removal/">AC and air duct mold removal</a>.</li>
 <li><strong>Spots in the shower, on grout or under the sink:</strong> use the checks on <a href="/services/bathroom-mold-removal/">bathroom mold removal</a>.</li>
 <li><strong>Something leaked, flooded or got rained on:</strong> start with <a href="/services/mold-after-water-damage/">mold removal after water damage</a>.</li>
+<li><strong>Soft drywall, a brown ring or a stained ceiling:</strong> go to <a href="/services/drywall-ceiling-mold-removal/">drywall and ceiling mold removal</a>.</li>
+<li><strong>Dark roof boards, damp insulation or a sweating duct:</strong> see <a href="/services/attic-mold-removal/">attic mold removal</a>.</li>
+<li><strong>Fuzz on shoes, clothes or a sofa:</strong> try <a href="/services/closet-furniture-mold-removal/">closet and furniture mold removal</a>.</li>
+<li><strong>A leak from another unit, or a question for the board:</strong> read <a href="/services/condo-mold-removal/">condo mold removal</a>.</li>
+<li><strong>An office, shop, restaurant or rental building:</strong> use <a href="/services/commercial-mold-remediation/">commercial mold remediation</a>.</li>
 <li><strong>A musty smell with no clear source, or several rooms at once:</strong> begin at <a href="/">Fort Lauderdale mold removal</a>.</li>
 </ul>
 <h2>Questions to ask any mold remediator</h2>

@@ -5,10 +5,10 @@
 
 | | Step | State |
 |---|---|---|
-| Previous | Step 1: Niche, city, brand and domain check | Done |
-| Current | Step 2: Build 1, website and legal pages | Done, audit 0 issues. Push waiting on a repo |
-| Next | Step 3: Build 2, more service pages | Ready to start |
-| Coming | Build 3 locations, Build 4 blog and glossary, launch | Planned |
+| Previous | Step 2: Build 1, website and legal pages | Done, pushed |
+| Current | Step 3: Build 2, five more service pages (9 in total) | Done, audit 0 issues |
+| Next | Step 4: Build 3, locations hub and area pages | Ready to start |
+| Coming | Build 4 blog and glossary, then launch | Planned |
 
 ## Working rules
 - Update STATUS.md and RECORD-REGISTER.md after every step or build, then push all files to `main`.
@@ -23,11 +23,9 @@
 - Form variables: RESEND_API_KEY (secret), LEAD_TO_EMAIL, LEAD_FROM_EMAIL.
 
 ## Open items (owner)
-- Create an empty GitHub repo for this site.
-- Buy moldremovalfortlauderdalefl.us.
+- Buy moldremovalfortlauderdalefl.us at launch, after Build 4 (owner's plan).
 - Real phone number to replace (800) 555-0199. Do not launch with the placeholder.
-- Confirm LeadSmart routing, what counts as a paid mold call, and that they approve the wording.
+- After the site is live: submit it to LeadSmart for review, and ask what counts as a paid mold call.
 - Confirm the call flow announces recording at the start. Florida needs everyone's consent.
-- Confirm Anjam Javed as the owner named on the legal pages.
 - Have a Florida lawyer confirm the referral wording is enough under the mold licensing law (Fla. Stat. § 468.8419).
 - Photos: pages use drawn diagrams so far. Attach photos if you want them added.

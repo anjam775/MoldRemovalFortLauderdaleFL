@@ -12,6 +12,7 @@ import pages_home  # noqa: E402
 import pages_support  # noqa: E402
 import pages_services  # noqa: E402
 import services_data  # noqa: E402
+import services_build2  # noqa: E402
 import assets  # noqa: E402
 
 
@@ -34,7 +35,7 @@ def main():
     os.makedirs(OUT)
     home = dict(url=pages_home.URL, title=pages_home.TITLE, description=pages_home.DESC,
                 h_body=pages_home.body(), schema_nodes=pages_home.schema(), trail=None)
-    services = [pages_services.render(p) for p in services_data.PAGES]
+    services = [pages_services.render(p) for p in services_data.PAGES + services_build2.PAGES]
     built = []
     for d in [home] + services + [fn() for fn in pages_support.ALL]:
         write(out_path(d["url"]), page(**d))

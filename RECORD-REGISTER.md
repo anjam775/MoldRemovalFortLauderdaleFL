@@ -6,8 +6,8 @@ Log of every step. New entries go at the bottom, and the file is pushed after ea
 |---|---|---|---|
 | 1 | Niche, city, brand and domain check | Done | 2026-12-24 |
 | 2 | Build 1: website and legal pages | Done | 2026-12-24 |
-| 3 | Build 2: more service pages | **Next** | – |
-| 4 | Build 3: locations | Coming | – |
+| 3 | Build 2: five more service pages | Done | 2026-12-24 |
+| 4 | Build 3: locations | **Next** | – |
 | 5 | Build 4: blog hub, posts, glossary | Coming | – |
 | 6 | Launch | Coming | – |
 
@@ -26,3 +26,14 @@ Log of every step. New entries go at the bottom, and the file is pushed after ea
 - **Schema:** Organization, WebSite, HomeAndConstructionBusiness (no address, hours or ratings), Service, WebPage, FAQPage, BreadcrumbList, CollectionPage.
 - **Checks:** audit 0 issues, no broken internal links; all pages opened at 360, 768 and 1280 px with no sideways scroll or console errors; form validation message works. Live email sending is untested until Resend is set up.
 - **Skipped on purpose:** a page in the search results contained text aimed at AI tools. It was ignored and not used as a source.
+
+## Step 3: Build 2
+- **Owner answers:** repo created; domain to be bought at launch after Build 4; phone stays a placeholder; LeadSmart routing and Anjam Javed on legal pages confirmed; LeadSmart will review after the domain is live.
+- **Build 1 pushed** to github.com/anjam775/MoldRemovalFortLauderdaleFL.
+- **New pages (words, main content):** condo 1,667; attic 1,640; drywall and ceiling 1,638; closet and furniture 1,634; commercial about 1,660. The site now has 20 pages, 18 of them indexable.
+- **Benchmark:** one local attic article (about 650 words). Competitor pages for the other four topics were not measured.
+- **Sources opened:** Fla. Stat. §§ 718.111(5) and 718.113; OSHA mold guide; EPA guide chapter 2; UF/IFAS (closing a seasonal home, mildew, room-by-room moisture); Florida Solar Energy Center; Building Science Corporation. EPA mold course chapter 4 was read as a search extract only.
+- **Not sourced:** trade-practice statements, such as how far past visible mold drywall is cut, the asbestos caution for pre-1980s ceilings, and the age and layout of local buildings.
+- **Diagrams:** five new ones, one per page.
+- **Links:** every service page has at least 3 in-text links from other pages. Home, the services hub and the Build 1 pages link to the new ones.
+- **Checks:** audit 0 issues; all pages opened at 360, 768 and 1280 px with no sideways scroll or console errors; the longer Services menu was checked on desktop.
